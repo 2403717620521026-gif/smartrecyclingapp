@@ -10,7 +10,7 @@ import AdminPage from "./pages/AdminPage.jsx";
 import RedeemPage from "./pages/RedeemPage.jsx";
 import LoginPage from "./pages/LoginPage.jsx";
 
-const BASE_URL = "http://localhost:5000";
+const BASE_URL = import.meta.env.VITE_BACKEND_URL;
 
 const initialUsers = [];
 
